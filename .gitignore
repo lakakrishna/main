@@ -1,0 +1,4 @@
+# VSCode Remote Containers
+.vscode-remote-containers/
+*.node
+node_modules/
